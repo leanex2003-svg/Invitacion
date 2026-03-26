@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Invitación Boda | Leonardo & Miluska</title>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- TARJETA INICIAL (COVER) -->
+  <div class="invitation-cover" id="coverInvitation">
+    <div class="cover-card">
+      <div class="cover-icon"><i class="fas fa-envelope-open-text"></i></div>
+      <div class="cover-names">
+        Leonardo
+        <span> & </span>
+        Miluska
+      </div>
+      <div class="cover-date">10 · ABRIL · 2026</div>
+      <div class="click-text">
+        <i class="fas fa-hand-pointer"></i> CLICK PARA ABRIR LA INVITACIÓN
+      </div>
+      <div class="reserved-line">
+        <i class="fas fa-glass-cheers"></i> HEMOS RESERVADO LUGAR EN SU HONOR
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <div class="main-content" id="mainInvitation">
+    <div class="bg-texture"></div>
+
+    <div class="container">
+      <div class="invitation-card">
+
+        <!-- HERO -->
+        <div class="hero">
+          <div class="tagline">SAVE THE DATE</div>
+
+          <div class="names">
+            Leonardo <span>&</span> Miluska
+          </div>
+
+          <div class="hero-quote">
+            Con mucha alegría, queremos compartir contigo el día más importante de nuestras vidas
+          </div>
+
+          <div class="date-hero">
+            10 · ABRIL · 2026
+          </div>
+
+          <div class="hero-icons">
+            <i class="fas fa-ring"></i>
+            <i class="fas fa-heart"></i>
+          </div>
+        </div>
+
+        <!-- COUNTDOWN -->
+        <div class="countdown-section">
+          <div class="countdown-title">
+            <i class="far fa-calendar-alt"></i> Faltan para el gran día
+          </div>
+
+          <div class="countdown-timer" id="countdown">
+            <div class="time-box">
+              <div class="time-number" id="days">00</div>
+              <div class="time-label">Días</div>
+            </div>
+
+            <div class="time-box">
+              <div class="time-number" id="hours">00</div>
+              <div class="time-label">Horas</div>
+            </div>
+
+            <div class="time-box">
+              <div class="time-number" id="minutes">00</div>
+              <div class="time-label">Minutos</div>
+            </div>
+
+            <div class="time-box">
+              <div class="time-number" id="seconds">00</div>
+              <div class="time-label">Segundos</div>
+            </div>
+          </div>
+        </div>
+        <!-- ÁRBOL CON 3 FOTOS EN CORAZÓN
+        <div class="feature-photo-heart-section">
+          <div class="heart-tree-gallery" aria-label="Galería con árbol y fotos en corazón">
+            <img src="./arbol-corazones.png" alt="Árbol decorativo de corazones" class="tree-bg">
+
+            <div class="tree-heart tree-heart-top" aria-label="Foto 02"></div>
+            <div class="tree-heart tree-heart-left" aria-label="Foto 03"></div>
+            <div class="tree-heart tree-heart-right" aria-label="Foto 04"></div>
+          </div>
+        </div> -->
+
+        <!-- CELEBRACIÓN -->
+        <div class="section">
+          <div class="section-title">Celebración</div>
+
+          <div class="timeline-grid">
+
+            <!-- Ceremonia Civil -->
+            <div class="event-card">
+              <div class="event-info">
+                <div class="event-time"><i class="far fa-clock"></i> 11:00 AM</div>
+                <div class="event-name">Ceremonia Civil</div>
+
+                <div class="event-address">
+                  <i class="fas fa-map-marker-alt"></i> Parque del Encuentro, La Victoria<br>
+                  Av. José Gálvez Barrenechea con Av. Portocarrero
+                </div>
+
+                <div class="event-note">
+                  <i class="fas fa-check-circle"></i> Sellamiento posterior en otro recinto
+                </div>
+
+              </div>
+
+              <a class="map-btn" href="https://maps.app.goo.gl/hZkxRHrqhPmPTuES9?g_st=aw" target="_blank"
+                rel="noopener noreferrer">
+                <i class="fas fa-location-dot"></i> Ver mapa
+              </a>
+            </div>
+
+            <!-- Sellamiento -->
+            <div class="event-card">
+              <div class="event-info">
+                <div class="event-time"><i class="far fa-clock"></i> 4:30 PM</div>
+                <div class="event-name">Sellamiento</div>
+
+                <div class="event-address">
+                  <i class="fas fa-church"></i> Capilla / Recinto Ceremonia<br>
+                  (Cerca al parque)
+                </div>
+              </div>
+
+              <a class="map-btn" href="https://maps.app.goo.gl/e33tR4Edm9DBoXoX9?g_st=aw" target="_blank"
+                rel="noopener noreferrer">
+                <i class="fas fa-location-dot"></i> Ubicación sellamiento
+              </a>
+            </div>
+
+            <!-- Recepción -->
+            <div class="event-card">
+              <div class="event-info">
+                <div class="event-time"><i class="far fa-clock"></i> 8:00 PM</div>
+                <div class="event-name">Recepción · Cena & Fiesta</div>
+
+                <div class="event-address">
+                  <i class="fas fa-map-pin"></i> Federico Barreto 250, La Victoria<br>
+                  Salón de Eventos
+                </div>
+
+                <div class="event-note">
+                  <i class="fas fa-utensils"></i> Cena: 20:00 hrs |
+                  <i class="fas fa-music"></i> Fiesta: 21:00 hrs (1 hora de intervalo)
+                </div>
+              </div>
+
+              <a class="map-btn" href="https://maps.app.goo.gl/PVLahZqoVVWYqHYX6?g_st=ac" target="_blank"
+                rel="noopener noreferrer">
+                <i class="fas fa-location-dot"></i> Lugar recepción
+              </a>
+            </div>
+          </div>
+
+          <div class="interval-note">
+            <i class="fas fa-hourglass-half"></i>
+            <strong>Intervalo especial:</strong> Después de la cena, la fiesta comenzará en
+            <strong>1 hora</strong>. Disfruta de un brindis y sorpresas.
+          </div>
+        </div>
+
+        <!-- DRESS CODE -->
+        <div class="section">
+          <div class="section-title">Etiqueta · Dress code</div>
+
+          <div class="dresscode-box">
+            <p class="dresscode-head"><i class="fas fa-tshirt"></i> Formal / Elegancia</p>
+            <p class="dresscode-text">
+              Los novios lucirán una paleta especial. Por favor, <strong>evita utilizar</strong> estos tonos:
+            </p>
+
+            <div class="forbidden-colors">
+              <span class="color-chip"><span class="color-swatch" style="background: #5a5a3a;"></span> Verde
+                oliva</span>
+              <span class="color-chip"><span class="color-swatch" style="background: #838641;"></span> Olivina</span>
+              <span class="color-chip"><span class="color-swatch" style="background: #3e4a2f;"></span> Verde oliva
+                oscuro</span>
+              <span class="color-chip"><span class="color-swatch" style="background: #b8a77d;"></span> Caqui</span>
+              <span class="color-chip"><span class="color-swatch" style="background: #7c6e48;"></span> Caqui
+                oscuro</span>
+              <span class="color-chip"><span class="color-swatch" style="background: #8f9e5c;"></span> Verde
+                caqui</span>
+            </div>
+
+            <div class="dresscode-footnote">
+              <i class="fas fa-check-circle"></i> Vestimenta formal: traje, vestido largo o cocktail elegante
+            </div>
+          </div>
+          <!--
+          <div class="dresscode-photo-section">
+            <div class="dresscode-photo-frame">
+              <img src="./Foto03.jpeg" alt="Foto especial de la pareja">
+            </div>
+          </div>
+        </div> -->
+
+          <!-- DETALLES IMPORTANTES -->
+          <div class="section details-important-section">
+            <div class="section-title">Detalles importantes</div>
+
+            <div class="info-cards">
+              <div class="info-card">
+                <i class="fas fa-calendar-week"></i>
+                <h4>Horarios clave</h4>
+                <ul>
+                  <li>🌿 11:00 · Ceremonia Civil</li>
+                  <li>✨ 16:30 · Sellamiento</li>
+                  <li>🍽️ 20:00 · Recepción / Cena</li>
+                  <li>🎉 21:00 · Fiesta</li>
+                </ul>
+              </div>
+
+              <div class="info-card">
+                <i class="fas fa-map-marked-alt"></i>
+                <h4>Ubicaciones</h4>
+                <p>
+                  Cada evento tiene su mapa. Llega con 15 min de anticipación.
+                  Usa los botones de mapa para guiarte.
+                </p>
+              </div>
+
+              <div class="info-card">
+                <i class="fas fa-gift"></i>
+                <h4>Lluvia de sobres</h4>
+                <p>
+                  Tu presencia es el mejor regalo. Si deseas bendecirnos,
+                  habrá una alcancía simbólica.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FOOTER -->
+          <div class="footer">
+            <i class="fas fa-heart"></i> Leonardo & Miluska · 10 de Abril 2026 <i class="fas fa-heart"></i><br>
+            <span>"Y ahora permanecen la fe, la esperanza y el amor; el mayor de ellos es el amor"</span>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
